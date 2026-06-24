@@ -1,1 +1,1 @@
-# Exerc-cios-com-Express-Handlebars-e-Sequelize-completo
+# Exercicios-com-Express-Handlebars-e-Sequelize-completo
